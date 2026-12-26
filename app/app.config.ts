@@ -46,7 +46,7 @@ export default defineAppConfig({
       'aria-label': 'Kevin Logan on GitHub'
     }, {
       'icon': 'i-simple-icons-x',
-      'to': 'https://x.com/agentickevin_',
+      'to': 'https://x.com/kevinmlogan_',
       'target': '_blank',
       'aria-label': 'Kevin Logan on X'
     }]
