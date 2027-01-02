@@ -34,7 +34,7 @@ My favorite thing about Charlotte is the people. I always thought people in Cinc
 
 ## Won Best Agent at the Fastbreak AI hackathon
 
-The idea for this one came from my girlfriend. She'd come across a company where instead of booking a call with a salesperson, you just hop on a call with an AI agent that walks you through the product. You don't have to wait around to get something on the calendar, and if it's not for you, you can leave without that awkward moment with a real person on the other end. I loved that, so I built my own version for the hackathon and called it Alex, the 24/7 Sales Demo Agent.
+The idea for this one came from my girlfriend. She'd come across a company where instead of booking a call with a salesperson, you just hop on a call with an AI agent that walks you through the product. You don't have to wait around to get something on the calendar, and if it's not for you, you can leave without that awkward moment with a real person on the other end. I loved that, so I built my own version for the hackathon and called it [Alex, the 24/7 Sales Demo Agent](/projects/sales-demo-agent).
 
 ![Meet Alex, the 24/7 Sales Demo Agent](/images/blogs/2026-year-in-review/s2-meet-alex.gif){class="max-h-96 w-auto mx-auto"}
 
