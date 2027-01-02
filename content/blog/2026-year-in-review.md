@@ -60,7 +60,7 @@ This year I got to stand next to my brother as his best man, and since the weddi
 
 ![Kevin and four groomsmen walking down a tree-lined road in kilts](/images/blogs/2026-year-in-review/s4-groomsmen-kilts.jpg){class="max-h-96 w-auto mx-auto"}
 
-I also gave the best man speech, in a kilt jacket and a black cowboy hat. About a quarter of the way in, my brain decided to take a quick vacation, and there I was in a cowboy hat in front of everyone with absolutely nothing. It felt like forever. Then it all came rushing back, and I finished strong. 
+I also gave the best man speech, in a kilt jacket and a black cowboy hat. About a quarter of the way in, my brain decided to take a quick vacation, and there I was in a cowboy hat in front of everyone with absolutely nothing. It felt like forever. Then it all came rushing back, and I finished strong. I got a lot of good laughs in the process and was proud of the speech I was able to deliver. 
 
 ![Kevin giving his best man speech in a kilt jacket and black cowboy hat](/images/blogs/2026-year-in-review/s4-best-man-speech.jpg){class="max-h-96 w-auto mx-auto"}
 
